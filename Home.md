@@ -1,7 +1,7 @@
 Welcome to the jcunit wiki!
 JCUnit is a testing framework to perform combinatorial testings in Java.
 
-# Background
+# [Background](wiki/Background)
 * Combinariatorial testings
   * Pairwise testings
   * Orthogonai array testings
