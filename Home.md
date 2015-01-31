@@ -41,6 +41,6 @@ JCUnit is a testing framework to perform combinatorial testings in Java.
 * Multiple FSM support
 * (t.b.d.)
 
-# FAQ
+# [FAQ](wiki/FAQ)
 * Why is JCUnit building a JSON-like string by itself?
 * Why isn't JCUnit using 'Preconditions' of Guava?
