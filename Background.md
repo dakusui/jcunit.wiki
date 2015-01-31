@@ -1,4 +1,4 @@
-# Explosion fo test cases
+# Explosion of test cases
 (t.b.d.)
 # Combinatorial testings
 (t.b.d.)
