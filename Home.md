@@ -9,11 +9,11 @@ JCUnit is a testing framework to perform combinatorial testings in Java.
 * JCUnit
   * Write spec and let the computers do the rest
 
-# Design policy of JCUnit
+# [Design policy of JCUnit](wiki/DesignPolicy)
 * Based on JUnit4 annotation mechanism
 * Using external libraries as less as possible
 
-# Software design of JCUnit
+# [Software design of JCUnit](wiki/Design)
 * Interaction with JUnit framework
   * JCUnit
   * JCUnitRunner
@@ -25,7 +25,7 @@ JCUnit is a testing framework to perform combinatorial testings in Java.
     * FSM support
   * ConstraintHandler
 
-# Examples
+# [Examples](wiki/Examples)
 * Testing a quadratic equation resolver
 * Testing a finite state machine
   * First FSM example
@@ -34,7 +34,7 @@ JCUnit is a testing framework to perform combinatorial testings in Java.
   * Generating test cases
   * Generating BDD scenarios
 
-# Limitations
+# [Limitations](wiki/Limitations)
 * Constraint handlings
 * FSM support and negative tests
 * Working with IntelliJ
