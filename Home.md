@@ -7,6 +7,24 @@
 |**0.5.x**|**Development** versions              |Continually released|
 
 # Release history
+```0.{odd number}.x``` releases are development ones, where various enhancements and specification changes happen (, author tries to keep JCUnit compatible with previous stable version, though). While ```0.{even number}.x``` are stable ones, where only bug fixes will be made.
+
+## 0.5.5 (Oct/25/2015)
+In this release, the biggest change was to [separate annotation system from the other part of JCUnit](https://github.com/dakusui/jcunit/issues/23). By this change, it became easier to reuse tuple generators, create your own plugings, or even to create your own runners.
+Package names of annotations and plugins are updated. Also ```init``` and ```parameterTypes``` methods of plugins are removed and plug-ins are now able to declare their parameters in constructors using ```@Param``` annotation.
+
+To [reuse default levels](https://github.com/dakusui/jcunit/issues/22) of primitive types, JCUnit now exposes ```@FactorField.DefaultLevels``` class, which has various ```xyzLevels``` (```xyz``` can be a name of a primitive type) methods.
+ 
+[Documents were organized](https://github.com/dakusui/jcunit/issues/21) into 3 pages.
+* [```README.md```](https://github.com/dakusui/jcunit/blob/0.5.x/README.md)
+* [```TIPS.md```](https://github.com/dakusui/jcunit/blob/0.5.x/src/site/markdown/TIPS.md)
+* [```FSM.md```](https://github.com/dakusui/jcunit/blob/0.5.x/src/site/markdown/FSM.md)
+ 
+### Enhancements
+* **[Issue-#21](https://github.com/dakusui/jcunit/issues/21):** Organize documentation
+* **[Issue-#22](https://github.com/dakusui/jcunit/issues/22):** Expose default values of @FactorField
+* **[Issue-#23](https://github.com/dakusui/jcunit/issues/23):** Separate annotation system from the other parts of JCUnit
+
 ## 0.5.4 (Oct/5/2015)
 ### Enhancements
 * **[Issue-#9](https://github.com/dakusui/jcunit/issues/9):** Local constraints support:
@@ -16,5 +34,7 @@
 ###Fixed bugs
 * **[Issue-#14](https://github.com/dakusui/jcunit/issues/14):** Story objects are not refreshed before each test case is executed. Due to this issue, nested FSMs might not be tested when there is more than one test method in a test class.
 
+# References
+* [Blog](http://jcunit.hatenablog.jp/) (Japanese; 日本語)
 
 
