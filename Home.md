@@ -19,6 +19,17 @@ To [reuse default levels](https://github.com/dakusui/jcunit/issues/22) of primit
 * [```README.md```](https://github.com/dakusui/jcunit/blob/0.5.x/README.md)
 * [```TIPS.md```](https://github.com/dakusui/jcunit/blob/0.5.x/src/site/markdown/TIPS.md)
 * [```FSM.md```](https://github.com/dakusui/jcunit/blob/0.5.x/src/site/markdown/FSM.md)
+
+Maven coordinate for this release is following.
+
+```xml
+
+    <dependency>
+      <groupId>com.github.dakusui</groupId>
+      <artifactId>jcunit</artifactId>
+      <version>0.5.5</version>
+    </dependency>
+```
  
 ### Enhancements
 * **[Issue-#21](https://github.com/dakusui/jcunit/issues/21):** Organize documentation
