@@ -33,7 +33,8 @@ Maven coordinate for this release is following.
       <version>0.5.5</version>
     </dependency>
 ```
- 
+Note that annotations, plugins (tuple generators, constraint managers, etc), and some other classes are moved to other packages. ```DefaultLevelsProvider``` and ```MethodLevelsProvider``` are abolished.
+
 ### Enhancements
 * **[Issue-#21](https://github.com/dakusui/jcunit/issues/21):** Organize documentation
 * **[Issue-#22](https://github.com/dakusui/jcunit/issues/22):** Expose default values of @FactorField
