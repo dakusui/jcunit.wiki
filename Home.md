@@ -1,4 +1,6 @@
 # Release plan
+```0.{odd number}.x``` releases are development ones, where various enhancements and specification changes happen (, author tries to keep JCUnit compatible with previous stable version, though). While ```0.{even number}.x``` are stable ones, where only bug fixes will be made.
+
 |Version|Release item                            |Target date         |
 |:-------:|:-------------------------------------|:------------------:|
 |**0.6.x**|**Stable** versions                   |                    |
@@ -7,8 +9,6 @@
 |**0.5.x**|**Development** versions              |Continually released|
 
 # Release history
-```0.{odd number}.x``` releases are development ones, where various enhancements and specification changes happen (, author tries to keep JCUnit compatible with previous stable version, though). While ```0.{even number}.x``` are stable ones, where only bug fixes will be made.
-
 ## 0.5.5 (Oct/25/2015)
 In this release, the biggest change was to [separate annotation system from the other part of JCUnit](https://github.com/dakusui/jcunit/issues/23). By this change, it became easier to reuse tuple generators, create your own plugings, or even to create your own runners.
 Package names of annotations and plugins are updated. Also ```init``` and ```parameterTypes``` methods of plugins are removed and plug-ins are now able to declare their parameters in constructors using ```@Param``` annotation.
