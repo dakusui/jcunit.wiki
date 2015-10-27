@@ -1,5 +1,5 @@
 # Release plan
-```0.{odd number}.x``` releases are development ones, where various enhancements and specification changes happen (, author tries to keep JCUnit compatible with previous stable version, though). While ```0.{even number}.x``` are stable ones, where only bug fixes will be made.
+```n.{odd number}.x``` releases are development ones, where various enhancements and specification changes happen (, author tries to keep JCUnit compatible with previous stable version, though). While ```n.{even number}.x``` are stable ones, where only bug fixes will be made.
 
 |Version|Release item                            |Target date         |
 |:--------|:-------------------------------------|:-------------------|
