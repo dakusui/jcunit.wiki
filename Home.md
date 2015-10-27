@@ -2,13 +2,13 @@
 ```0.{odd number}.x``` releases are development ones, where various enhancements and specification changes happen (, author tries to keep JCUnit compatible with previous stable version, though). While ```0.{even number}.x``` are stable ones, where only bug fixes will be made.
 
 |Version|Release item                            |Target date         |
-|:-------:|:-------------------------------------|:-------------------|
+|:--------|:-------------------------------------|:-------------------|
 |**0.6.x**|**Stable** versions                   |                    |
-|  0.6.0  |* [Coverage report #10](https://github.com/dakusui/jcunit/issues/10)|Dec/2015|
+|* 0.6.0  |* [Coverage report #10](https://github.com/dakusui/jcunit/issues/10)|Dec/2015|
 |         |* [Generated test suite reusability #19](https://github.com/dakusui/jcunit/issues/19)||
 |**0.5.x**|**Development** versions              |Continually released|
-| 0.5.5   |* See release history                 |Oct/25/2015(done)   |
-| 0.5.4   |* See release history                 |Oct/5/2015(done)   |
+|* 0.5.5  |* See release history                 |Oct/25/2015(done)   |
+|* 0.5.4  |* See release history                 |Oct/5/2015(done)   |
 
 
 # Release history
