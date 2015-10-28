@@ -3,7 +3,7 @@ Since ```JCUnit``` is a general purpose testing framework, it must be able to te
 Since it is a general purpose framework, 
 * It must be run under Java SE 6
 * No external libraries unless explicitly stated. Its dependencies on external libraries are [```combinatoradix```][2], a very small and predictable library to enumerate permutations and combinations, and [```JUnit```][1] itself. 
-* When a checked exception is thrown to upper level, it should be wrapped with a ```JCUnitException```, which is a ```RuntimeException```, or its subclasses.
+* When a checked exception is caught by ```JCUnit```'s code and thrown to upper levels, it should be wrapped with a ```JCUnitException```, which is extending ```RuntimeException```, or its subclasses.
 
 And the author of ```JCUnit``` considers following items are important
 
