@@ -10,6 +10,11 @@ And the author of ```JCUnit``` considers following items are important
 * JCUnit must run test cases in a test suite it generates in a fixed order always to let the user be sure if a defect he/she finds is reproducible one or it changes behaviour from time to time.
 * Try to generate manageable size of test suite. But not try to generate the smallest one in the world. There are already so many fine products/algorithms like [PICT][3].
 
+## Collections
+* raw-type collections shouldn't be used.
+* Use ```LinkedHashMap``` when we need key-value mapping unless it is very clear that it's safe
+* Use ```List```s are preferred to arrays.
+
 # References
 * [1] JUnit
 * [2] combinatoradix
