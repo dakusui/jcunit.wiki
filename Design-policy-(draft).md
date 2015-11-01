@@ -15,6 +15,9 @@ And the author of ```JCUnit``` considers following items are important
 * Use ```LinkedHashMap``` when we need key-value mapping unless it is very clear that it's safe
 * Use ```List```s are preferred to arrays.
 
+## Popular style
+* Popular style coding like 'fluent' object building, ```StringUtils.join```, etc, but not included in Java 6 API, it will be provided ```XyzUtils' classes.
+
 # References
 * [1] JUnit
 * [2] combinatoradix
