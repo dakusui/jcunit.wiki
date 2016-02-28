@@ -1,11 +1,11 @@
 Since ```JCUnit``` is a general purpose testing framework, it must be able to test various products from a library to applications and various phases from unit testing to system testing. But product domain specific features and phase specific features are not in focus of it and they should be provided outside this product, e.g., Log collection mechanism, which will be useful for system testing, or adapters for web applications will not be included as a part of this product.
 
-Since it is a general purpose framework, 
+Followings are current design policies of ```JCUnit```,
 * It must be run under Java SE 6
 * No external libraries unless explicitly stated. Its dependencies on external libraries are [```combinatoradix```][2], a very small and predictable library to enumerate permutations and combinations, and [```JUnit```][1] itself. 
 * When a checked exception is caught by ```JCUnit```'s code and thrown to upper levels, it should be wrapped with a ```JCUnitException```, which is extending ```RuntimeException```, or its subclasses.
 
-And the author of ```JCUnit``` considers following items are important
+And the author of ```JCUnit``` considers following items are important to use it in practice.
 
 * JCUnit must run test cases in a test suite it generates in a fixed order always to let the user be sure if a defect he/she finds is reproducible one or it changes behaviour from time to time.
 * Try to generate manageable size of test suite. But not try to generate the smallest one in the world. There are already so many fine products/algorithms like [PICT][3] that do it.
