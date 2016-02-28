@@ -8,7 +8,7 @@ Since it is a general purpose framework,
 And the author of ```JCUnit``` considers following items are important
 
 * JCUnit must run test cases in a test suite it generates in a fixed order always to let the user be sure if a defect he/she finds is reproducible one or it changes behaviour from time to time.
-* Try to generate manageable size of test suite. But not try to generate the smallest one in the world. There are already so many fine products/algorithms like [PICT][3].
+* Try to generate manageable size of test suite. But not try to generate the smallest one in the world. There are already so many fine products/algorithms like [PICT][3] that do it.
 
 ## Collections
 * raw-type collections shouldn't be used.
