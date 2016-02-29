@@ -1,6 +1,6 @@
-<img src="https://github.com/dakusui/jcunit/blob/0.6.x/src/main/resources/JCunit-logo.png" alt="jcunit" style="width;100"> is a project to provide a general purpose Java testing framework based on combinatorial testing technique.
+<img src="/resources/images/JCunit-logo.png" alt="jcunit" style="width;100"> is a project to provide a general purpose Java testing framework based on combinatorial testing technique.
 
-The product should be able to test various products from a library to applications and various phases from unit testing to system testing. But product specific features and phase specific features are not in focus of it and they should be provided outside this product, e.g., Log collection mechanism, which will be useful for system testing, or adapters for web applications will not be included in this product. Please refer to [Design policy](https://github.com/dakusui/jcunit/wiki/Design-policy) for more detail.
+The product should be able to test various products from a library to applications and various phases from unit testing to system testing. But product specific features and phase specific features are not in focus of it and they should be provided outside this product, e.g., Log collection mechanism, which will be useful for system testing, or adapters for web applications will not be included in this product. Please refer to [About JCUnit](About JCUnit.md) and [Design policy](Design-policy) for more detail.
 
 # Release plan
 ```n.{odd number}.x``` releases are development ones, where various enhancements and specification changes happen (, author tries to keep JCUnit compatible with previous stable version, though). While ```n.{even number}.x``` are stable ones, where only bug fixes will be made.
