@@ -12,4 +12,7 @@
     * [02.TIPS](0.6.x-manual-02.TIPS)
     * [03.EXAMPLES](0.6.x-manual-03.EXAMPLES)
     * [04.FSM](0.6.x-manual-04.FSM)
+    * [05.Coverage reporting](0.6.x-manual-05.Coverage reporting)
+    * [06.Reusing a generated test suite](0.6.x-manual-06.Reusing a generated test suite)
+    * [07.Automatic negative test generation](0.6.x-manual-07.Automatic negative test generation)
   * [License](0.6.x-License)
