@@ -8,7 +8,7 @@ The product should be able to test various products from a library to applicatio
 |Version|Release item                            |Target date         |
 |:--------|:-------------------------------------|:-------------------|
 |**0.6.x**|**Stable** versions                   |                    |
-|- 0.6.0  |- [Coverage report #10](https://github.com/dakusui/jcunit/issues/10)|Dec/2015 -> Feb/2016 -> Early Mar/2016|
+|- 0.6.0  |- [Coverage report #10](https://github.com/dakusui/jcunit/issues/10)|Dec/2015 -> Feb/2016 -> Early Mar/2016 -> Mar/3/2016(done)|
 |         |- [Generated test suite reusability #19](https://github.com/dakusui/jcunit/issues/19)||
 |         |- ["Smart" negative test generation feature #49](https://github.com/dakusui/jcunit/issues/49)||
 |**0.5.x**|**Development** versions              |Continually released|
