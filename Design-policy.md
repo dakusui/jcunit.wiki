@@ -16,7 +16,7 @@ And the author of ```JCUnit``` considers following items are important to use it
 * Use ```List```s are preferred to arrays.
 
 ## Coding style
-* Popular styles, coding such as 'fluent' object building,  ```StringUtils.join```, etc, are preferred. But we cannot use popular libraries. They will be provided ```XyzUtils``` classes.
+* Popular styles, coding such as 'fluent' object building,  ```StringUtils.join```, etc, are preferred. But we cannot use popular libraries. Those will be provided as ```XyzUtils``` classes.
 * Instead of ```Preconditoins.checkXyz```, use ```Checks.checkxyz```.  
 
 # References
