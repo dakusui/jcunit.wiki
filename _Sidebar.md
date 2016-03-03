@@ -15,4 +15,4 @@
     * [05.Coverage reporting](0.6.x-manual-05.Coverage reporting)
     * [06.Reusing a generated test suite](0.6.x-manual-06.Reusing a generated test suite)
     * [07.Automatic negative test generation](0.6.x-manual-07.Automatic negative test generation)
-  * [License](0.6.x-License)
+* [License](License)
