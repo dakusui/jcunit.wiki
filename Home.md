@@ -19,8 +19,8 @@ The product should be able to test various products from a library to applicatio
 * [0.6.x progress](https://github.com/dakusui/jcunit/milestones/0.6.0)
 
 # Release history
-* For 0.6.x versions, see [Changes in 0.6.x](0.6.x/Changes.md)
-* For 0.5.x versions, see [Changes in 0.5.x](0.5.x/Changes.md)
+* For 0.6.x versions, see [Changes in 0.6.x](/0.6.x-Changes)
+* For 0.5.x versions, see [Changes in 0.5.x](0.5.x-Changes)
 
 # References
 * [Source code](https://github.com/dakusui/jcunit)
