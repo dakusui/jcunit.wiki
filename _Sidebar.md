@@ -4,7 +4,6 @@
 * **0.5.x**
   * [Changes](0.5.x-Changes)
 * **[0.6.x](0.6.x)**
-  * [Overview](0.6.x-Overview)
   * [Changes](0.6.x-Changes)
   * [Building from source](0.6.x-Building from source)
   * [Features](0.6.x-Features)
