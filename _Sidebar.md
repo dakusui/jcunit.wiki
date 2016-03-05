@@ -3,10 +3,10 @@
 * **[Design policy](Design-policy)**
 * **0.5.x**
   * [Changes](0.5.x-Changes)
-* **0.6.x**
+* **[0.6.x](0.6.x)**
   * [Overview](0.6.x-Overview)
   * [Changes](0.6.x-Changes)
-  * [Build and installation](0.6.x-Build and installation)
+  * [Building from source](0.6.x-Building from source)
   * [Features](0.6.x-Features)
     * [01.BASIC](0.6.x-manual-01.BASIC)
     * [02.TIPS](0.6.x-manual-02.TIPS)
