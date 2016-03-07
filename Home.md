@@ -15,6 +15,7 @@ The product should be able to test various products from a library to applicatio
 |- 0.5.5  |- See release history                 |Oct/25/2015(done)   |
 |- 0.5.4  |- See release history                 |Oct/5/2015(done)   |
 
+* [0.6.x](https://github.com/dakusui/jcunit/wiki/0.6.x)
 * [0.6.x release content](https://github.com/dakusui/jcunit/issues?utf8=%E2%9C%93&q=milestone%3A0.6.0+)
 * [0.6.x progress](https://github.com/dakusui/jcunit/milestones/0.6.0)
 
