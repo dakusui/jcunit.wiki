@@ -7,6 +7,9 @@ The product should be able to test various products from a library to applicatio
 
 |Version|Release item                            |Target date         |
 |:--------|:-------------------------------------|:-------------------|
+|**0.8.x**|**Stable** versions                   |0.8.0  - Nov/2016   |
+|**0.7.x**|**Development** versions              |0.7.0  - Aug/2016   |
+|         |                                      |0.7.1+ - as needed  |
 |**0.6.x**|**Stable** versions                   |                    |
 |- 0.6.0  |- [Coverage report #10](https://github.com/dakusui/jcunit/issues/10)|Dec/2015 -> Feb/2016 -> Early Mar/2016 -> Mar/3/2016(done)|
 |         |- [Generated test suite reusability #19](https://github.com/dakusui/jcunit/issues/19)||
@@ -20,6 +23,7 @@ The product should be able to test various products from a library to applicatio
 * [0.6.x progress](https://github.com/dakusui/jcunit/milestones/0.6.0)
 
 # Release history
+* For 0.7.x versions, see [Changes in 0.7.x](https://github.com/dakusui/jcunit/wiki/0.7.x-Changes)
 * For 0.6.x versions, see [Changes in 0.6.x](https://github.com/dakusui/jcunit/wiki/0.6.x-Changes)
 * For 0.5.x versions, see [Changes in 0.5.x](https://github.com/dakusui/jcunit/wiki/0.5.x-Changes)
 
