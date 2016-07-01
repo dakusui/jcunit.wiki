@@ -25,4 +25,9 @@
     * [05.Coverage reporting](0.7.x-manual-05.Coverage reporting)
     * [06.Reusing a generated test suite](0.7.x-manual-06.Reusing a generated test suite)
     * [07.Automatic negative test generation](0.7.x-manual-07.Automatic negative test generation)
+    * New features
+      * [08.AETG support](0.7.x-manual-08.AETG)
+      * [09.API](0.7.x-manual-09.API)
+      * [10.New Constraint Checking Interface](0.7.x-manual-10.constraint)
+      * [11.Simplified annotation interface](0.7.x-manual-11.annotations)
 * **[License](License)**
