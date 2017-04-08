@@ -1,6 +1,6 @@
 * **[Home](Home)**
-* **[About JCUnit](About JCUnit)**
-* **[Goals of JCUnit](Goals of JCUnit)**
+* **[About JCUnit](About-JCUnit)**
+* **[Goals of JCUnit](Goals-of-JCUnit)**
 * **[Design policy](Design-policy)**
 * **0.5.x**
   * [Changes](0.5.x-Changes)
