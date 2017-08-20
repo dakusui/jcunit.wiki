@@ -37,10 +37,10 @@ That is, if we ensure to cover "Linux + Jetty", "Jetty + Java SE8", etc (all the
 
 If you run this example,
 
-* [ConfigExample](https://github.com/dakusui/jcunit/blob/0.7.x-develop/src/test/java/com/github/dakusui/jcunit/examples/config/ConfigExample.java)
+* [ConfigExample](https://github.com/dakusui/jcunit/blob/0.8.x-develop/src/test/java/com/github/dakusui/jcunit8/examples/config/ConfigExample.java)
 
-you will notice that only 17 test cases can cover all possible value pairs.
-17 vs 432 sounds impressive, doesn't it?
+you will notice that only 14 test cases can cover all possible value pairs.
+14 vs 432 sounds impressive, doesn't it?
 
 # Refefences
 * [1] "Pairwise Testing", A website for pairwise technique
