@@ -2,34 +2,36 @@
 * **[About JCUnit](About-JCUnit)**
 * **[Goals of JCUnit](Goals-of-JCUnit)**
 * **[Design policy](Design-policy)**
-* **[0.7.x](0.7.x)**
-  * [Design policy](0.7.x-Design-policy)
-  * [Changes](0.7.x-Changes)
-  * [Building from source](0.7.x-Building-from-source)
-  * [Features](0.7.x-Features)
-    * [01.BASIC](0.7.x-manual-01.BASIC)
-    * [02.TIPS](0.7.x-manual-02.TIPS)
-    * [03.EXAMPLES](0.7.x-manual-03.EXAMPLES)
-    * [04.FSM](0.7.x-manual-04.FSM)
-    * [05.Coverage reporting](0.7.x-manual-05.Coverage-reporting)
-    * [06.Reusing a generated test suite](0.7.x-manual-06.Reusing-a-generated-test-suite)
-    * [07.Automatic negative test generation](0.7.x-manual-07.Automatic-negative-test-generation)
-    * New features
-      * [08.AETG support](0.7.x-manual-08.AETG)
-      * [09.API](0.7.x-manual-09.API)
-      * [10.New Constraint Checking Interface](0.7.x-manual-10.constraint)
-      * [11.Simplified annotation interface](0.7.x-manual-11.annotations)
-* **[0.6.x](0.6.x)**
-  * [Changes](0.6.x-Changes)
-  * [Building from source](0.6.x-Building-from-source)
-  * [Features](0.6.x-Features)
-    * [01.BASIC](0.6.x-manual-01.BASIC)
-    * [02.TIPS](0.6.x-manual-02.TIPS)
-    * [03.EXAMPLES](0.6.x-manual-03.EXAMPLES)
-    * [04.FSM](0.6.x-manual-04.FSM)
-    * [05.Coverage reporting](0.6.x-manual-05.Coverage-reporting)
-    * [06.Reusing a generated test suite](0.6.x-manual-06.Reusing-a-generated-test-suite)
-    * [07.Automatic negative test generation](0.6.x-manual-07.Automatic-negative-test-generation)
-* **0.5.x**
-  * [Changes](0.5.x-Changes)
+* **[0.8.x](0.8.x)**
+* **Old versions**
+  * **[0.7.x](0.7.x)**
+    * [Design policy](0.7.x-Design-policy)
+    * [Changes](0.7.x-Changes)
+    * [Building from source](0.7.x-Building-from-source)
+    * [Features](0.7.x-Features)
+      * [01.BASIC](0.7.x-manual-01.BASIC)
+      * [02.TIPS](0.7.x-manual-02.TIPS)
+      * [03.EXAMPLES](0.7.x-manual-03.EXAMPLES)
+      * [04.FSM](0.7.x-manual-04.FSM)
+      * [05.Coverage reporting](0.7.x-manual-05.Coverage-reporting)
+      * [06.Reusing a generated test suite](0.7.x-manual-06.Reusing-a-generated-test-suite)
+      * [07.Automatic negative test generation](0.7.x-manual-07.Automatic-negative-test-generation)
+      * New features
+        * [08.AETG support](0.7.x-manual-08.AETG)
+        * [09.API](0.7.x-manual-09.API)
+        * [10.New Constraint Checking Interface](0.7.x-manual-10.constraint)
+        * [11.Simplified annotation interface](0.7.x-manual-11.annotations)
+  * **[0.6.x](0.6.x)**
+    * [Changes](0.6.x-Changes)
+    * [Building from source](0.6.x-Building-from-source)
+    * [Features](0.6.x-Features)
+      * [01.BASIC](0.6.x-manual-01.BASIC)
+      * [02.TIPS](0.6.x-manual-02.TIPS)
+      * [03.EXAMPLES](0.6.x-manual-03.EXAMPLES)
+      * [04.FSM](0.6.x-manual-04.FSM)
+      * [05.Coverage reporting](0.6.x-manual-05.Coverage-reporting)
+      * [06.Reusing a generated test suite](0.6.x-manual-06.Reusing-a-generated-test-suite)
+      * [07.Automatic negative test generation](0.6.x-manual-07.Automatic-negative-test-generation)
+  * **0.5.x**
+    * [Changes](0.5.x-Changes)
 * **[License](License)**
