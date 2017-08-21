@@ -2,6 +2,8 @@
 
 The product is able to test various products from a library to applications and various phases from unit testing to system testing. But product specific features and phase specific features are not in focus of it and they should be provided outside this product, e.g., Log collection mechanism, which will be useful for system testing, or adapters for web applications will not be included in this product. Please refer to [About JCUnit](About-JCUnit) and [Design policy](Design-policy) for more detail.
 
+This work was presented at [ICST2017](http://aster.or.jp/conference/icst2017/)(IEEE International Conference on Software Testing 2017) and paper about it is found [here](http://ieeexplore.ieee.org/document/7928008/).
+
 # Release plan
 ```n.{odd number}.x``` releases are development ones, where various enhancements and specification changes happen (, author tries to keep JCUnit compatible with previous stable version, though). While ```n.{even number}.x``` are stable ones, where only bug fixes will be made.
 
