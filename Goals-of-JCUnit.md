@@ -1,2 +1,2 @@
 # Test design as code
-(t.b.d.)
+In a nutshell, the goal of *JCUnit* is "Model your application as code and let JCUnit do the rest." as stated at [the first line of the repository](https://github.com/dakusui/jcunit).
