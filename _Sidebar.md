@@ -3,6 +3,8 @@
 * **[Goals of JCUnit](Goals-of-JCUnit)**
 * **[Design policy](Design-policy)**
 * **[0.8.x](0.8.x)**
+  * [Design](0.8.x-Design)
+  * [Annotations](0.8.x-Annotations)
 * **[Older versions](Older-versions)**
   * [Design policy](0.7.x-Design-policy)
   * **[0.7.x](0.7.x)**
