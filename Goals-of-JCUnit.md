@@ -26,7 +26,7 @@ Following is a JUnit test code that I would write first for a certain software u
 
 This test method looks clean so far, but the test class that encloses this method will become messier and messier as you try to improve test coverage over your SUT because you will need to keep adding similar but slightly different test methods to try with different data sets and queries. 
 
-When we have another dataset ```B.dat```, you will add another 
+When we have another dataset ```B.dat```, you will add another set of test methods.
 ```java
 
   @Test 
@@ -69,27 +69,69 @@ Next you will want to another set of variants of the test methods above for a qu
 
 ```
 
-You've already had 4 test methods, probably you want to refactor this test class. Is it a good idea to extract a method ```exerciseTest``` such as following?
+You've already had 4 test methods, probably you want to refactor this test class. Is it a good idea to extract a method ```exercise``` such as following?
 
 ```java
 
   @Test 
   public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
-    assertThat(exerciseTest("dataset/directory/A.dat", "query:X=x"), sizeIsEqualTo(1));    
+    assertThat(exercise("dataset/directory/A.dat", "query:X=x"), sizeIsEqualTo(1));    
   }
   @Test 
   public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
-    assertThat(exerciseTest("dataset/directory/B.dat", "query:X=x"), sizeIsEqualTo(1));    
+    assertThat(exercise("dataset/directory/B.dat", "query:X=x"), sizeIsEqualTo(1));    
   }
   @Test 
   public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
-    assertThat(exerciseTest("dataset/directory/A.dat", "query:Y=y"), sizeIsEqualTo(2));    
+    assertThat(exercise("dataset/directory/A.dat", "query:Y=y"), sizeIsEqualTo(2));    
   }
   @Test 
   public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
-    assertThat(exerciseTest("dataset/directory/B.dat", "query:Y=y"), sizeIsEqualTo(3));    
+    assertThat(exercise("dataset/directory/B.dat", "query:Y=y"), sizeIsEqualTo(3));    
+  }
+
+  private ResultSet exercise(String dataSetName, String queryString) {
+    DataSet dataSet = DataSetRepository.load(dataSetName); //given
+    Sut sut = Sut.createSut(dataSet);
+    return sut.performQuery(queryString));  //when
   }
 
 ```
+
+Or if you are familiar with ```Parameterized``` runner, this can become a bit cleaner.
+
+```java
+
+   @RunWith(Parameterized.class)
+   public class ExampleTest {
+    @Parameters
+    public static Collection<Object[]> data() {
+        return Arrays.asList(new Object[][] {     
+                 { "dataset/directory/A.dat", "query:X=x", sizeIsEqualTo(1) }, 
+                 { "dataset/directory/B.dat", "query:X=x", sizeIsEqualTo(1) }, 
+                 { "dataset/directory/A.dat", "query:Y=y", sizeIsEqualTo(2) }, 
+                 { "dataset/directory/B.dat", "query:Y=y", sizeIsEqualTo(3) }
+           });
+    }
+
+    public ExampleTest(String dataSetName, String queryString, Matcher matcher) {
+      this.dataSetName = dataSetName;
+      this.queryString = queryString;
+      this.matcher = matcher
+    }
+
+    @Test
+    public void test() {
+        assertThat(exercise(this.dataSetName, this.queryString), this.matcher);
+    }
+
+    private ResultSet exercise(String dataSetName, String queryString) {
+      DataSet dataSet = DataSetRepository.load(dataSetName); //given
+      Sut sut = Sut.createSut(dataSet);
+      return sut.performQuery(queryString));  //when
+    }
+   }
+```
+
 Right now, factors involved in this test are only 2, but it is quite common situation for you to have several or a dozen of (or even more) factors you want to try with. In such a situation, the number of test cases can easily explode or you need to accept a risk where you are missing important combinations in your test class.
 
