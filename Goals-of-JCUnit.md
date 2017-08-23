@@ -69,28 +69,10 @@ Next you will want to another set of variants of the test methods above for a qu
 
 ```
 
-You've already had 4 test methods, but it is not so easy to refactor them because what you would want to verify in test methods is it a good idea to extract a method ```exerciseTest``` such as following?
+You've already had 4 test methods, probably you want to refactor this test class. Is it a good idea to extract a method ```exerciseTest``` such as following?
 
 ```java
-  @Test 
-  public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
-    assertThat(
-      exerciseTest("dataset/directory/A.dat", "query:X=x"), 
-      ResultSetMatchers.sizeIsEqualTo(1)
-    );    
-  }
 
-  private ResultSet exerciseTest(String dataSetName, String queryString,...) {
-    DataSet dataSet = DataSetRepository.load(dataSetName); //given
-    Sut sut = Sut.createSut(dataSet);
-    return sut.performQuery(queryString);  //when
-  }
-
-```
-
-But as you may already notice, since the test's expectation can be different depending on a combination of a value assigned to ```dataSet``` and the query you give to ```performQuery```, this approach wouldn't work that good. Suppose that the ```query:Y=y``` should retrieve 2 documents from dataSet ```A.dat``` but 3 from ```B.dat```. 
-
-```java
   @Test 
   public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
     assertThat(exerciseTest("dataset/directory/A.dat", "query:X=x"), sizeIsEqualTo(1));    
