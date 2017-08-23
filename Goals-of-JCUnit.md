@@ -88,7 +88,26 @@ You've already had 4 test methods, but it is not so easy to refactor them becaus
 
 ```
 
-But as you may notice, since the test's expectation can be different depending on a combination of a value assigned to ```dataSet``` and the query you give to ```performQuery```, this approach wouldn't work that good. Suppose that the ```query:Y=y``` should retrieve 2 documents from dataSet ```A.dat``` but 3 from ```B.dat```. 
+But as you may already notice, since the test's expectation can be different depending on a combination of a value assigned to ```dataSet``` and the query you give to ```performQuery```, this approach wouldn't work that good. Suppose that the ```query:Y=y``` should retrieve 2 documents from dataSet ```A.dat``` but 3 from ```B.dat```. 
 
+```java
+  @Test 
+  public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
+    assertThat(exerciseTest("dataset/directory/A.dat", "query:X=x"), sizeIsEqualTo(1));    
+  }
+  @Test 
+  public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
+    assertThat(exerciseTest("dataset/directory/B.dat", "query:X=x"), sizeIsEqualTo(1));    
+  }
+  @Test 
+  public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
+    assertThat(exerciseTest("dataset/directory/A.dat", "query:Y=y"), sizeIsEqualTo(2));    
+  }
+  @Test 
+  public void givenDataSetA$whenPerformQueryX$then1entryReturned() {
+    assertThat(exerciseTest("dataset/directory/B.dat", "query:Y=y"), sizeIsEqualTo(3));    
+  }
+
+```
 Right now, factors involved in this test are only 2, but it is quite common situation for you to have several or a dozen of (or even more) factors you want to try with. In such a situation, the number of test cases can easily explode or you need to accept a risk where you are missing important combinations in your test class.
 
