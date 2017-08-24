@@ -2,7 +2,7 @@ In a nutshell, the goal of **JCUnit** is "Model your application as code and let
 
 In this section, I'll walkthrough how we implement a JUnit test class usually.
 
-## Pains in JUnit test codes
+# Pains in JUnit test codes
 
 Following is a JUnit test code that I would write first for a certain software under test, ```Sut```.
 
@@ -68,6 +68,8 @@ Next you will want to another set of variants of the test methods above for a qu
 
 ```
 
+## ```Parameterized``` runner
+
 You've already had 4 test methods, probably you want to refactor this test class. Is it a good idea to extract a method ```exercise``` such as following?
 
 ```java
@@ -97,7 +99,7 @@ You've already had 4 test methods, probably you want to refactor this test class
 
 ```
 
-Or if you are familiar with ```Parameterized``` runner, this can become a bit cleaner.
+Or if you are familiar with ```Parameterized``` runner, you make it a bit cleaner.
 
 ```java
 
