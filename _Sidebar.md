@@ -3,9 +3,9 @@
 * **[Technique](Technique)**
 * **[Design policy](Design-policy)**
 * **[0.8.x](0.8.x)**
+  * [Features](0.8.x-Features)
   * [Installation](0.8.x-Installation)
   * [Tutorial](0.8.x-Tutorial)
-  * [Features](0.8.x-Features)
   * [Design](0.8.x-Design)
   * [Annotations](0.8.x-Annotations)
 * **[Older versions](Older-versions)**
