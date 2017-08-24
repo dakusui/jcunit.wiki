@@ -183,7 +183,7 @@ On the other hand, if requirements above are met, why don't you use ```@Paramete
 
 # Constraints
 (t.b.d.)
-# Model
+# Models
 (t.b.d.)
 
 # References
