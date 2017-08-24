@@ -1,9 +1,9 @@
-# Test design as code
+# Background: Test design as code
 In a nutshell, the goal of **JCUnit** is "Model your application as code and let JCUnit do the rest." as stated at [the first line of the repository](https://github.com/dakusui/jcunit).
 
 In this section, I'll walkthrough how we implement a JUnit test class usually.
 
-## Background: Pains in JUnit test codes
+## Pains in JUnit test codes
 
 Following is a JUnit test code that I would write first for a certain software under test, ```Sut```.
 
@@ -135,3 +135,50 @@ Or if you are familiar with ```Parameterized``` runner, this can become a bit cl
 
 Right now, factors involved in this test are only 2, but it is quite common situation for you to have several or a dozen of (or even more) factors you want to try with. In such a situation, the number of test cases can easily explode or you need to accept a risk where you are missing important combinations in your test class.
 
+## ```Theories``` runner
+One painkiller for this is to use ```Theories``` runner which automatically generates and executes all the possible test cases for all the given values (```@DataPoints```) of all the given parameters.
+
+Following is a code snippet from [farenda.com](http://farenda.com/junit/junit-theories-with-datapoints/) [[1]] (simplified by me)
+
+```java
+
+@RunWith(Theories.class)
+public class TheoriesAndDataPointsTest {
+    @DataPoints("a values")
+    public static int[] aValues() {
+        return {1, 2};
+    }
+ 
+    @DataPoints("b values")
+    public static int[] bValues() {
+        return {3, 4};
+    } 
+
+    @Theory
+    public void sumShouldBeCommutative(@FromDataPoints("a values") int a,
+                                       @FromDataPoints("b values") int b) {
+        System.out.printf("a = %d, b = %d%n", a, b);
+        assertEquals(a + b, b + a);
+    }
+}
+```
+
+This should print following to stdout.
+
+```
+a = 1, b = 3
+a = 1, b = 4
+a = 2, b = 3
+a = 2, b = 4
+```
+
+It generates complete test cases by using Cartesian product. This approach should work
+* if you only have a small number of parameters to be tested
+* and if each test case takes only small amount of time
+
+If any of them is broken, the approach will not work. If you have a lot of parameters, the number of test cases will grow in exponential order. If a test case takes a significant amount of time, the total execution time can become unendurably long easily.
+
+On the other hand, if requirements above are met, why don't you use ```@Parameterized``` runner with which you can add/remove desired test cases to find a acceptable balance between coverage and execution time? Taking a risk to miss important combinations can be mitigated by reviewing the test suite carefully, although it might not be fun and error process, but at least you have a way.
+
+# References
+[1] JUnit Theories with DataPoints, farenda.com, http://farenda.com/junit/junit-theories-with-datapoints/
