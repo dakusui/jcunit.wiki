@@ -180,4 +180,6 @@ If any of them is broken, the approach will not work. If you have a lot of param
 On the other hand, if requirements above are met, why don't you use ```@Parameterized``` runner with which you can add/remove desired test cases to find a acceptable balance between coverage and execution time? Taking a risk to miss important combinations can be mitigated by reviewing the test suite carefully, although it might not be fun and error process, but at least you have a way.
 
 # References
-[1] JUnit Theories with DataPoints, farenda.com, http://farenda.com/junit/junit-theories-with-datapoints/
+* [1] "JUnit Theories with DataPoints", farenda.com 
+
+[1]: http://farenda.com/junit/junit-theories-with-datapoints/
