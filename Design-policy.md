@@ -1,7 +1,7 @@
 Since ```JCUnit``` is a general purpose testing framework, it must be able to test various products from a library to applications in various phases from unit testing to system testing. Therefore product domain specific features and phase specific features are not in focus of it and they should be provided outside this product, e.g., Log collection mechanism, which will be useful for system testing, or adapters for web applications will not be included as a part of this product.
 
 Followings are design policies of ```JCUnit``` (0.8.x or later),
-* It must be run under Java SE 8
+* It must be run under Java SE 8. If you need to work with older versions of Java, please use [0.7.x](0.7.x).
 * No external libraries unless carefully designed and explicitly stated. Its dependencies on external libraries are only  [```combinatoradix```](2), a very small and predictable library to enumerate permutations and combinations, and [```JUnit```](1) itself as of now. 
 * When a checked exception is caught by ```JCUnit```'s code and thrown to upper levels, it should be wrapped with a ```JCUnitException```, which is extending ```RuntimeException```, or its subclasses.
 
