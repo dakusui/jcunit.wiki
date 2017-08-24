@@ -137,7 +137,7 @@ Right now, factors involved in this test are only 2, but it is quite common situ
 ## ```Theories``` runner
 One painkiller for this is to use ```Theories``` runner which automatically generates and executes all the possible test cases for all the given values (```@DataPoints```) of all the given parameters.
 
-Following is a code snippet from [farenda.com](http://farenda.com/junit/junit-theories-with-datapoints/) [[1]] (simplified by me)
+Following is a code snippet from [farenda.com][1] (simplified by me)
 
 ```java
 
