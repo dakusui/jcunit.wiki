@@ -33,3 +33,4 @@ This work was presented at [ICST2017](http://aster.or.jp/conference/icst2017/)(I
 # References
 * [Source code](https://github.com/dakusui/jcunit)
 * [Blog](http://jcunit.hatenablog.jp/) (Japanese; 日本語)
+* [Test Design as Code: JCUnit](http://ieeexplore.ieee.org/document/7928008/)
