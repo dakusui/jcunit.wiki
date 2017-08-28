@@ -9,7 +9,7 @@ This work was presented at [ICST2017](http://aster.or.jp/conference/icst2017/)(I
 
 |Version|Release item                            |Target date         |
 |:--------|:-------------------------------------|:-------------------|
-|**0.9.x**|**Developmentversions**               |0.9.0  - Nov/2017   |
+|**0.9.x**|**Development　versions**               |0.9.0  - Nov/2017   |
 |**0.8.x**|**Stable** versions                   |0.8.12+ - as needed |
 |**0.7.x**|**Development** versions              |0.7.0  - Aug/2016   |
 |         |                                      |0.7.1+ - as needed  |
