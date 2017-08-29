@@ -182,6 +182,39 @@ If any of them is broken, the approach will not work. If you have a lot of param
 On the other hand, if requirements above are met, why don't you use ```@Parameterized``` runner with which you can add/remove desired test cases to find a acceptable balance between coverage and execution time? Taking a risk to miss important combinations can be mitigated by reviewing the test suite carefully, although it might not be fun and error process, but at least you have a way.
 
 # Constraints
+Next important fact is that not all the possible combinations of parameters used in a test suite are valid in testing. If you have a think of a following example, that figures out a quadratic equation,
+
+```java
+public class QuadraticEquationSolver {
+  private final int a;
+  private final int b;
+  private final int c;
+
+  public static class Solutions {
+    public final double x1;
+    public final double x2;
+    // skip...
+  }
+
+  public QuadraticEquationSolver(int a, int b, int c) {
+    this.a = a;
+    this.b = b;
+    this.c = c;
+  }
+
+  public Solutions solve() {
+    double a = this.a;
+    double b = this.b;
+    double c = this.c;
+    return new Solutions(
+        (-b + Math.sqrt(b * b - 4 * c * a)) / (2 * a),
+        (-b - Math.sqrt(b * b - 4 * c * a)) / (2 * a)
+    );
+  }
+}
+```
+combinations such as ```(a,b,c)=(1,1,1)``` and ```(0,2,1)``` are not valid.
+
 (t.b.d.)
 # Models
 (t.b.d.)
