@@ -179,41 +179,23 @@ It generates complete test cases by using Cartesian product. This approach shoul
 
 If any of them is broken, the approach will not work. If you have a lot of parameters, the number of test cases will grow in exponential order. If a test case takes a significant amount of time, the total execution time can become unendurably long easily.
 
-On the other hand, if requirements above are met, why don't you use ```@Parameterized``` runner with which you can add/remove desired test cases to find a acceptable balance between coverage and execution time? Taking a risk to miss important combinations can be mitigated by reviewing the test suite carefully, although it might not be fun and error process, but at least you have a way.
+On the other hand, if requirements above are met, why don't you use ```@Parameterized``` runner with which you can add/remove desired test cases to find a acceptable balance between coverage and execution time? Taking a risk to miss important combinations can be mitigated by reviewing the test suite carefully, although it might not be fun and error-prone process, but at least you have a way.
+
+As it will be mentioned later, JCUnit provides another way to address this problem using combinatorial testing technique. (t.b.d.)
 
 # Constraints
-Next important fact is that not all the possible combinations of parameters used in a test suite are valid in testing. If you have a think of a following example, that figures out a quadratic equation,
+Next important fact is that not all the possible combinations of parameters used in a test suite are valid in testing. If you have a think of a following example that has six parameters,
 
-```java
-public class QuadraticEquationSolver {
-  private final int a;
-  private final int b;
-  private final int c;
+|Factor            |Levels                                   |
+|:----------------:|:----------------------------------------|
+|Platform          |Linux, MacOSX, Windows                   |
+|Java              |JavaSE7, JavaSE8, OpenJDK7               |
+|Browser           |Safari, Firefox, Chrome, InternetExplorer|
+|DBMS              |PostgreSQL, MySQL, SQLServer             |
+|Application server|Jetty, Tomcat                            |
+|Web server        |Apache HTTP server, IIS                  |
 
-  public static class Solutions {
-    public final double x1;
-    public final double x2;
-    // skip...
-  }
-
-  public QuadraticEquationSolver(int a, int b, int c) {
-    this.a = a;
-    this.b = b;
-    this.c = c;
-  }
-
-  public Solutions solve() {
-    double a = this.a;
-    double b = this.b;
-    double c = this.c;
-    return new Solutions(
-        (-b + Math.sqrt(b * b - 4 * c * a)) / (2 * a),
-        (-b - Math.sqrt(b * b - 4 * c * a)) / (2 * a)
-    );
-  }
-}
-```
-combinations such as ```(a,b,c)=(1,1,1)``` and ```(0,2,1)``` are not valid.
+If the platform is set to Linux, the browser can't become InternetExplorer. If you are using ```@Theories``` runner you think this is not a problem since all the possible combinations will be tested and you can simply use ```assumeThat``` method to exclude those invalid patterns.
 
 (t.b.d.)
 # Models
