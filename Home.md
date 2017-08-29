@@ -20,7 +20,8 @@ This work was presented at [ICST2017](http://aster.or.jp/conference/icst2017/)(I
 |**0.5.x**|**Development** versions              |Continually released|
 |- 0.5.5  |- See release history                 |Oct/25/2015(done)   |
 |- 0.5.4  |- See release history                 |Oct/5/2015(done)   |
-Revised on Aug/29/2017.
+
+Revised on Aug/30/2017.
 
 * [0.6.x](https://github.com/dakusui/jcunit/wiki/0.6.x)
 * [0.6.x release content](https://github.com/dakusui/jcunit/issues?utf8=%E2%9C%93&q=milestone%3A0.6.0+)
