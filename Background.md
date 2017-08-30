@@ -177,7 +177,7 @@ It generates complete test cases by using Cartesian product. This approach shoul
 * if you only have a small number of parameters to be tested
 * and if each test case takes only small amount of time
 
-If any of them is broken, the approach will not work. If you have a lot of parameters, the number of test cases will grow in exponential order. If a test case takes a significant amount of time, the total execution time can become unendurably long easily.
+If any of them is broken, the approach will not be efficient enough. If you have a lot of parameters, the number of test cases will grow in exponential order. And if a test case takes a significant amount of time, the total execution time can become unendurably long easily.
 
 On the other hand, if requirements above are met, why don't you use ```@Parameterized``` runner with which you can add/remove desired test cases to find a acceptable balance between coverage and execution time? Taking a risk to miss important combinations can be mitigated by reviewing the test suite carefully, although it might not be fun and error-prone process, but at least you have a way.
 
@@ -195,7 +195,7 @@ Next important fact is that not all the possible combinations of parameters used
 |Application server|Jetty, Tomcat                            |
 |Web server        |Apache HTTP server, IIS                  |
 
-If the platform is set to Linux, the browser can't become InternetExplorer. If you are using ```@Theories``` runner you think this is not a problem since all the possible combinations will be tested and you can simply use ```assumeThat``` method to exclude those invalid patterns.
+If a parameter platform is set to Linux, the browser can't become InternetExplorer since we usually expect that it only runs on Windows. If you are using ```@Theories``` runner you think this is not a problem since all the possible combinations will be tested and you can simply use ```assumeThat``` method to exclude those invalid patterns.
 
 (t.b.d.)
 # Models
