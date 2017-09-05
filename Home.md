@@ -23,13 +23,13 @@ As a convention, development releases are versioned ```n.{odd number}.x```, wher
 
 Revised on Aug/30/2017.
 
-* [0.6.x](https://github.com/dakusui/jcunit/wiki/0.6.x)
-* [0.6.x release content](https://github.com/dakusui/jcunit/issues?utf8=%E2%9C%93&q=milestone%3A0.6.0+)
-* [0.6.x progress](https://github.com/dakusui/jcunit/milestones/0.6.0)
-
 # Release history
-* For 0.7.x versions, see [Changes in 0.7.x](https://github.com/dakusui/jcunit/wiki/0.7.x-Changes)
-* For 0.6.x versions, see [Changes in 0.6.x](https://github.com/dakusui/jcunit/wiki/0.6.x-Changes)
+* For 0.8.x versions, see [Changes in 0.8.x](0.8.x-Changes)
+* For 0.7.x versions, see [Changes in 0.7.x](0.7.x-Changes)
+* For 0.6.x versions, see [Changes in 0.6.x](0.6.x-Changes)
+  * [0.6.x](https://github.com/dakusui/jcunit/wiki/0.6.x)
+  * [0.6.x release content](https://github.com/dakusui/jcunit/issues?utf8=%E2%9C%93&q=milestone%3A0.6.0+)
+  * [0.6.x progress](https://github.com/dakusui/jcunit/milestones/0.6.0)
 * For 0.5.x versions, see [Changes in 0.5.x](https://github.com/dakusui/jcunit/wiki/0.5.x-Changes)
 
 # References
