@@ -2,7 +2,7 @@ In a nutshell, the goal of **JCUnit** is "Model your application as code and let
 
 In this section, I'll walkthrough how we implement a JUnit test class usually.
 
-# Pains in JUnit test codes
+# Challenges in JUnit test codes
 
 Following is a JUnit test code that I would write first for a certain software under test, ```Sut```.
 
@@ -177,11 +177,11 @@ It generates complete test cases by using Cartesian product. This approach shoul
 * if you only have a small number of parameters to be tested
 * and if each test case takes only small amount of time
 
-If any of them is broken, the approach will not be efficient enough. If you have a lot of parameters, the number of test cases will grow in exponential order. And if a test case takes a significant amount of time, the total execution time can become unendurably long easily.
+If any of them is broken, the approach will not be efficient enough. If you have a lot of parameters, the number of test cases will grow in exponential order, which cannot be tested by any powerful computer in practical time. And if a test case takes a significant amount of time, the total execution time can become unendurably long easily.
 
-On the other hand, if requirements above are met, why don't you use ```@Parameterized``` runner with which you can add/remove desired test cases to find a acceptable balance between coverage and execution time? Taking a risk to miss important combinations can be mitigated by reviewing the test suite carefully, although it might not be fun and error-prone process, but at least you have a way.
+On the other hand, if requirements above are met, why don't you use ```@Parameterized``` runner with which you can add/remove desired test cases to find acceptable balance between coverage and execution time? Taking a risk to miss important combinations can be mitigated by reviewing the test suite carefully, although it might not be fun and error-prone process, but at least you have a way.
 
-As it will be mentioned later, JCUnit provides another way to address this problem using combinatorial testing technique. (t.b.d.)
+As it will be mentioned later, JCUnit provides another way to address these problems using combinatorial testing technique. (t.b.d.)
 
 # Constraints
 Next important fact is that not all the possible combinations of parameters used in a test suite are valid in testing. If you have a think of a following example that has six parameters,
@@ -203,5 +203,6 @@ If a parameter platform is set to Linux, the browser can't become InternetExplor
 
 # References
 * [1] "JUnit Theories with DataPoints", farenda.com 
-
+* [2] "ecFeed", ecFeed.com
 [1]: http://farenda.com/junit/junit-theories-with-datapoints/
+[2]: http://ecfeed.com/
