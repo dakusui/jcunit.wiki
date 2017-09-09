@@ -8,7 +8,7 @@
   * [Installation](0.8.x-Installation)
   * [Tutorial](0.8.x-Tutorial)
   * [Design](0.8.x-Design)
-  * [Annotations](0.8.x-Annotations)
+  * [Annotations](0.8.x-Annotations-for-JUnit4)
 * **[Older versions](Older-versions)**
   * [Design policy](0.7.x-Design-policy)
   * **[0.7.x](0.7.x)**
