@@ -9,6 +9,16 @@
   * [Tutorial](0.8.x-Tutorial)
   * [Design](0.8.x-Design)
   * [Annotations](0.8.x-Annotations-for-JUnit4)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-RunWith)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-ConfigureWith)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-BeforeClass-AfterClass)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-BeforeTestCase-AfterTestCase)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-Before-After)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-ParameterSource)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-Condition)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-Given)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-Test)
+    * [Annotations for test class](0.8.x-Annotations-for-JUnit4-From)
 * **[Older versions](Older-versions)**
   * [Design policy](0.7.x-Design-policy)
   * **[0.7.x](0.7.x)**
