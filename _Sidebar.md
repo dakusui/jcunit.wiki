@@ -9,7 +9,7 @@
   * [Tutorial](0.8.x-Tutorial)
   * [Design](0.8.x-Design)
   * [Annotations](0.8.x-Annotations-for-JUnit4)
-    * [@RunWith](0.8.x-Annotations-for-JUnit4-RunWith)
+    * [@RunWith](0.8.x-Annotations-for-JUnit4-@RunWith)
     * [@ConfigureWith](0.8.x-Annotations-for-JUnit4-ConfigureWith)
     * [@{Before, After}Class](0.8.x-Annotations-for-JUnit4-BeforeClass-AfterClass)
     * [@{Before, After}TestCase](0.8.x-Annotations-for-JUnit4-BeforeTestCase-AfterTestCase)
