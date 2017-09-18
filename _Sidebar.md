@@ -9,7 +9,7 @@
   * [Tutorial](0.8.x-Tutorial)
   * [Design](0.8.x-Design)
   * [JUnit4 Annotations](0.8.x-Annotations-for-JUnit4)
-    * [Generating andexecuting test suite](0.8.x-Annotations-forJUnit4-Generating-and-executing-test-suite)
+    * [Generating and executing test suite](0.8.x-Annotations-forJUnit4-Generating-and-executing-test-suite)
     * [@RunWith](0.8.x-Annotations-for-JUnit4-@RunWith)
     * [@ConfigureWith](0.8.x-Annotations-for-JUnit4-@ConfigureWith)
     * [@{Before, After}Class](0.8.x-Annotations-for-JUnit4-@BeforeClass-@AfterClass)
