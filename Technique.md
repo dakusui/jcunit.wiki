@@ -5,6 +5,7 @@ About what combinatorial testings are, articles below are useful as a starting p
 * [Pairwise Testing][1]
 * [All-pairs testing](http://en.wikipedia.org/wiki/All-pairs_testing)
 * [Introduction to Combinatorial Testing](http://mse.isri.cmu.edu/software-engineering/documents/faculty-publications/miranda/kuhnintroductioncombinatorialtesting.pdf)
+* [Automated Combinatorial Testing for Software (ACTS)][3]
 
 Very roughly to say, it's a technique to generate test cases with good 'coverage'
 without making the number of test cases explode.
@@ -44,7 +45,9 @@ you will notice that only 14 test cases can cover all possible value pairs.
 
 # Refefences
 * [1] "Pairwise Testing", A website for pairwise technique
-* [2] "PICT", A most known powerful pairwise tool by microsoft, which is now open source.
+* [2] "PICT", A most known powerful pairwise tool by microsoft, which is now open source
+* [3] "Automated Combinatorial Testing for Software (ACTS)", NIST Computer Security Division
 
 [1]: http://www.pairwise.org/
 [2]: https://github.com/microsoft/pict
+[3]: http://csrc.nist.gov/groups/SNS/acts/index.html
