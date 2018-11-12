@@ -1,6 +1,6 @@
 ![JCUnit](https://raw.githubusercontent.com/dakusui/jcunit/0.6.x-develop/src/main/resources/JCunit-logo.png) is a project to provide a general purpose Java testing framework based on combinatorial testing technique.
 
-The product is able to test various products from libraries to applications and various phases from unit testing to system testing. But product specific features and phase specific features are not in focus of it and they should be provided outside this product, e.g., Log collection mechanism, which will be useful for system testing, or adapters for web applications will not be included in this product. Please refer to [Design policy](Design-policy) for more detail.
+The product is able to test various products from libraries to applications and various phases from unit testing to system testing. But product specific features and phase specific features are not in focus of it and they should be provided outside this product, e.g., Log collection mechanism, which will be useful for system testing, or adapters for web applications will not be included in this product. Please refer to [developers page](For-developers) for more detail.
 
 This work was presented at [ICST2017](http://aster.or.jp/conference/icst2017/)(IEEE International Conference on Software Testing 2017) and paper about it is found [here](http://ieeexplore.ieee.org/document/7928008/).
 
