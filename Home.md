@@ -9,7 +9,8 @@ As a convention, development releases are versioned ```n.{odd number}.x```, wher
 
 |Version|Release item                            |Target date         |
 |:--------|:-------------------------------------|:-------------------|
-|**1.0.x**|**Stable** versions                   |1.0.0  - Nov/2017   |
+|**1.0.x**|**Stable** versions                   |1.0.0  - Ja/2023    |
+|**0.10.x**|**Development** versions             |0.10.0 - Jun/2022   |
 |**0.8.x**|**Development** versions              |0.8.12+ - as needed |
 |**0.7.x**|**Development** versions              |0.7.0  - Aug/2016   |
 |         |                                      |0.7.1+ - as needed  |
